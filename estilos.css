@@ -1,0 +1,29 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Melhora a aparência das áreas com rolagem horizontal dos cards */
+.snap-x::-webkit-scrollbar {
+  height: 10px;
+}
+
+.snap-x::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+.snap-x::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 999px;
+}
+
+/* Mantém os ícones Lucide alinhados ao texto */
+[data-lucide] {
+  stroke-width: 2.2;
+  vertical-align: middle;
+}

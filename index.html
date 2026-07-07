@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>e-Clin | Plataforma institucional para clínicas-escola</title>
+  <meta name="description" content="Landing page estática do e-Clin, convertida a partir de um arquivo Next.js/TSX." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body class="bg-white text-slate-950 antialiased">
+  <main class="min-h-screen bg-white text-slate-950">
+    <header class="fixed left-0 top-0 z-50 w-full border-b-4 border-blue-300 bg-white">
+  <div class="flex h-24 w-full items-center justify-between px-6 sm:px-8 lg:px-10">
+    <a href="./01-index.html" class="flex items-center" aria-label="Página inicial e-Clin">
+      <img src="assets/eclin-new.png" alt="e-Clin" width="96" height="96" class="h-20 w-20 object-contain" />
+    </a>
+    <nav class="hidden items-center gap-8 md:flex">
+      <a href="#objetivo" class="text-lg font-medium text-black transition hover:text-blue-700">Objetivo</a>
+<a href="#diferenciais" class="text-lg font-medium text-black transition hover:text-blue-700">Diferencial</a>
+<a href="#funcionalidades" class="text-lg font-medium text-black transition hover:text-blue-700">Funcionalidades</a>
+<a href="#pitch" class="text-lg font-medium text-black transition hover:text-blue-700">Pitch</a>
+<a href="#equipe" class="text-lg font-medium text-black transition hover:text-blue-700">Equipe</a>
+<a href="#contato" class="text-lg font-medium text-black transition hover:text-blue-700">Contato</a>
+    </nav>
+  </div>
+</header>
+<section class="relative min-h-[94svh] overflow-hidden bg-[#eef7f7] pt-24">
+  <div class="absolute inset-0"><div class="absolute right-0 top-20 h-full w-1/2 bg-white/45"></div><div class="absolute bottom-0 left-0 h-32 w-full bg-gradient-to-t from-white to-transparent"></div></div>
+  <div class="relative mx-auto grid min-h-[calc(94svh-96px)] max-w-[1560px] gap-12 px-6 py-12 sm:px-10 lg:grid-cols-[0.88fr_1.12fr] lg:items-center lg:px-14">
+    <div>
+      <div class="mb-6 inline-flex rounded-full border border-white bg-white/85 px-3 py-1.5 text-sm font-black text-blue-800 shadow-sm">Plataforma institucional para cuidado, ensino e gestão clínica</div>
+      <h1 class="max-w-4xl text-4xl font-black leading-tight tracking-normal text-slate-950 sm:text-5xl lg:text-7xl">A clínica-escola mais organizada começa antes do atendimento.</h1>
+      <p class="mt-6 max-w-3xl text-base font-medium leading-8 text-slate-700 sm:text-xl">O e-Clin aproxima pacientes, secretaria, profissionais e supervisores em uma rotina digital para agendar, registrar, acompanhar e qualificar o cuidado prestado.</p>
+    </div>
+    <div class="relative min-h-[620px]">
+  <div class="absolute inset-x-0 top-8 mx-auto max-w-[900px] rotate-[-3deg] rounded-lg border border-white/70 bg-white/90 p-6 shadow-2xl shadow-slate-900/15 backdrop-blur">
+    <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+      <div>
+        <p class="text-xs font-black uppercase tracking-[0.16em] text-blue-700">Imagem do sistema</p>
+        <h3 class="mt-2 text-2xl font-black text-slate-950">Agenda clínica integrada</h3>
+      </div>
+      <div class="hidden gap-2 sm:flex"><div class="h-9 w-9 rounded-md bg-blue-100"></div><div class="h-9 w-9 rounded-md bg-emerald-100"></div><div class="h-9 w-9 rounded-md bg-amber-100"></div></div>
+    </div>
+    <div class="grid gap-4 pt-4 md:grid-cols-[1.1fr_0.9fr]">
+      <div class="space-y-3"><div class="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex min-w-0 items-center gap-3">
+    <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-700"><i data-lucide="calendar-check" class="inline-block " style="width:17px;height:17px"></i></div>
+    <span class="truncate text-sm font-black text-slate-800">08:00 - Roberto Neto</span>
+  </div>
+  <span class="shrink-0 rounded-md bg-slate-100 px-2.5 py-1 text-xs font-black text-slate-600">Confirmado</span>
+</div>
+<div class="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex min-w-0 items-center gap-3">
+    <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-700"><i data-lucide="heart-pulse" class="inline-block " style="width:17px;height:17px"></i></div>
+    <span class="truncate text-sm font-black text-slate-800">09:30 - Juliana Rocha</span>
+  </div>
+  <span class="shrink-0 rounded-md bg-slate-100 px-2.5 py-1 text-xs font-black text-slate-600">Triagem</span>
+</div>
+<div class="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex min-w-0 items-center gap-3">
+    <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-700"><i data-lucide="clipboard-check" class="inline-block " style="width:17px;height:17px"></i></div>
+    <span class="truncate text-sm font-black text-slate-800">11:00 - Lucas Gomes</span>
+  </div>
+  <span class="shrink-0 rounded-md bg-slate-100 px-2.5 py-1 text-xs font-black text-slate-600">Em atendimento</span>
+</div>
+<div class="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex min-w-0 items-center gap-3">
+    <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-blue-700"><i data-lucide="calendar-check" class="inline-block " style="width:17px;height:17px"></i></div>
+    <span class="truncate text-sm font-black text-slate-800">14:00 - Patricia Mendes</span>
+  </div>
+  <span class="shrink-0 rounded-md bg-slate-100 px-2.5 py-1 text-xs font-black text-slate-600">Retorno</span>
+</div></div>
+      <div class="rounded-lg border border-slate-200 bg-slate-50 p-4">
+        <div class="flex items-center justify-between">
+          <div><p class="text-xs font-black uppercase tracking-[0.16em] text-emerald-700">Paciente</p><p class="mt-1 text-lg font-black text-slate-950">Juliana Rocha</p></div>
+          <span class="text-emerald-700"><i data-lucide="heart-pulse" class="inline-block " style="width:20px;height:20px"></i></span>
+        </div>
+        <div class="mt-5 space-y-3"><div class="rounded-lg bg-white p-3 text-xs font-bold leading-5 text-slate-600 shadow-sm">Histórico do paciente ativo</div>
+<div class="rounded-lg bg-white p-3 text-xs font-bold leading-5 text-slate-600 shadow-sm">Formulário de pré-atendimento pendente</div>
+<div class="rounded-lg bg-white p-3 text-xs font-bold leading-5 text-slate-600 shadow-sm">Prescrição disponível</div>
+<div class="rounded-lg bg-white p-3 text-xs font-bold leading-5 text-slate-600 shadow-sm">Encaminhamento criado</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-8 right-0 hidden w-96 rounded-lg border border-white/75 bg-white/90 p-5 shadow-xl shadow-slate-900/10 backdrop-blur lg:block">
+    <div class="flex items-center gap-3">
+      <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700"><i data-lucide="clipboard-check" class="inline-block " style="width:22px;height:22px"></i></div>
+      <div><p class="text-sm font-black text-slate-950">Formulários pendentes</p><p class="text-xs font-bold text-slate-500">3 alertas para análise</p></div>
+    </div>
+    <div class="mt-4 grid grid-cols-3 gap-2"><div class="rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex items-center gap-3">
+    <div class="flex h-8 w-8 items-center justify-center rounded-md bg-blue-50 text-blue-700"><i data-lucide="clipboard-check" class="inline-block " style="width:16px;height:16px"></i></div>
+    <div>
+      <p class="text-xs font-black text-slate-950">Triagem</p>
+      <p class="mt-0.5 text-[11px] font-bold text-slate-500">Aberta</p>
+    </div>
+  </div>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex items-center gap-3">
+    <div class="flex h-8 w-8 items-center justify-center rounded-md bg-blue-50 text-blue-700"><i data-lucide="book-open-check" class="inline-block " style="width:16px;height:16px"></i></div>
+    <div>
+      <p class="text-xs font-black text-slate-950">Supervisão</p>
+      <p class="mt-0.5 text-[11px] font-bold text-slate-500">Ativa</p>
+    </div>
+  </div>
+</div>
+<div class="rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+  <div class="flex items-center gap-3">
+    <div class="flex h-8 w-8 items-center justify-center rounded-md bg-blue-50 text-blue-700"><i data-lucide="shield-check" class="inline-block " style="width:16px;height:16px"></i></div>
+    <div>
+      <p class="text-xs font-black text-slate-950">Auditoria</p>
+      <p class="mt-0.5 text-[11px] font-bold text-slate-500">OK</p>
+    </div>
+  </div>
+</div></div>
+  </div>
+</div>
+  </div>
+</section>
+<section id="objetivo" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-[#2f6f73] text-white"><div class="mx-auto max-w-[1560px]"><div class="mx-auto max-w-5xl text-center">
+  <p class="text-base font-black uppercase tracking-[0.22em] text-cyan-100">Objetivo</p>
+  <h2 class="mt-4 text-4xl font-black tracking-normal sm:text-5xl lg:text-6xl">Integrar cuidado, ensino e gestão em uma jornada digital para clínicas-escola.</h2>
+  <p class="mx-auto mt-7 max-w-4xl text-lg font-medium leading-9 text-white/85 sm:text-xl">O e-Clin centraliza solicitações, agenda, prontuário e acompanhamento acadêmico para que pacientes, secretaria, profissionais, alunos e supervisores trabalhem com mais continuidade, rastreabilidade e segurança no cuidado prestado.</p>
+  <div class="mt-12 grid gap-5 md:grid-cols-3"><div class="rounded-lg border border-white/20 bg-white/10 p-6"><p class="text-base font-bold leading-8 text-white/90 sm:text-lg">Organizar a jornada do paciente desde a solicitação inicial até o acompanhamento do histórico clínico.</p></div>
+<div class="rounded-lg border border-white/20 bg-white/10 p-6"><p class="text-base font-bold leading-8 text-white/90 sm:text-lg">Apoiar a secretaria, profissionais, alunos e supervisores em um fluxo digital único.</p></div>
+<div class="rounded-lg border border-white/20 bg-white/10 p-6"><p class="text-base font-bold leading-8 text-white/90 sm:text-lg">Fortalecer a gestão acadêmica e assistencial com registros mais claros, seguros e rastreáveis.</p></div></div>
+</div></div></section>
+<section id="diferenciais" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-slate-50"><div class="mx-auto max-w-[1560px]"><div class="max-w-4xl">
+  <p class="text-base font-black uppercase tracking-[0.18em] text-blue-700">Diferencial</p>
+  <h2 class="mt-4 text-4xl font-black tracking-normal sm:text-5xl text-slate-950">O e-Clin conecta a rotina clínica à formação acadêmica.</h2>
+  <p class="mt-6 text-lg font-medium leading-9 sm:text-xl text-slate-700">Mais do que organizar telas, a plataforma foi pensada para a realidade de uma clínica-escola: cuidado ao paciente, supervisão, atuação por perfil e rastreabilidade institucional no mesmo ambiente.</p>
+</div><div class="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4"><article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Diferencial do sistema</p><p class="mt-1 text-base font-black text-slate-950">Jornada completa do paciente</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-emerald-100 bg-emerald-50 text-emerald-700"><i data-lucide="heart-pulse" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Solicitação</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Paciente pede atendimento pelo portal</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Triagem</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Secretaria qualifica a demanda</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Histórico</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Atendimentos ficam conectados</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-emerald-100 bg-emerald-50 text-emerald-700"><i data-lucide="heart-pulse" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Jornada completa do paciente</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">O e-Clin acompanha o paciente desde a solicitação inicial até o histórico de atendimentos, reduzindo perda de informações entre etapas.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Diferencial do sistema</p><p class="mt-1 text-base font-black text-slate-950">Ensino e assistência no mesmo fluxo</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-blue-100 bg-blue-50 text-blue-700"><i data-lucide="graduation-cap" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Aluno</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Registra atendimento com orientação</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Supervisor</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Acompanha e valida a condução</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Equipe</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Professores fazem parte do serviço</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-blue-100 bg-blue-50 text-blue-700"><i data-lucide="graduation-cap" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Ensino e assistência no mesmo fluxo</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Alunos, profissionais e supervisores trabalham conectados, com acompanhamento acadêmico sem separar a rotina clínica da rotina de aprendizagem.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Diferencial do sistema</p><p class="mt-1 text-base font-black text-slate-950">Contexto por perfil e atuação</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-indigo-100 bg-indigo-50 text-indigo-700"><i data-lucide="users-round" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Paciente</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Acompanha dados e pendências</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Secretaria</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Gerencia agenda e solicitações</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Gestão</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Configura clínicas e equipes</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-indigo-100 bg-indigo-50 text-indigo-700"><i data-lucide="users-round" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Contexto por perfil e atuação</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Cada pessoa acessa o que precisa para agir com clareza, preservando permissões, papéis e responsabilidades da clínica-escola.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Diferencial do sistema</p><p class="mt-1 text-base font-black text-slate-950">Rastreabilidade institucional</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-rose-100 bg-rose-50 text-rose-700"><i data-lucide="shield-check" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Auditoria</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Ações ficam registradas</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Segurança</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Permissões por contexto</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Gestão</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Informações para tomada de decisão</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-rose-100 bg-rose-50 text-rose-700"><i data-lucide="shield-check" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Rastreabilidade institucional</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Registros, auditoria e organização das informações apoiam decisões mais seguras e uma gestão mais transparente do cuidado prestado.</p>
+</article></div></div></section>
+<section id="funcionalidades" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-white"><div class="mx-auto max-w-[1560px]"><div class="max-w-4xl">
+  <p class="text-base font-black uppercase tracking-[0.18em] text-blue-700">Funcionalidades principais</p>
+  <h2 class="mt-4 text-4xl font-black tracking-normal sm:text-5xl text-slate-950">Uma base única para a rotina da clínica-escola.</h2>
+  <p class="mt-6 text-lg font-medium leading-9 sm:text-xl text-slate-700">Agenda, prontuário, formulários, portal do paciente, supervisão acadêmica, segurança e auditoria reunidos em uma experiência institucional.</p>
+</div><div class="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4"><article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Agenda clínica integrada</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-blue-100 bg-blue-50 text-blue-700"><i data-lucide="calendar-check" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">08:00</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Roberto Neto - Confirmado</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">09:30</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Juliana Rocha - Triagem</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">11:00</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Lucas Gomes - Em atendimento</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-blue-100 bg-blue-50 text-blue-700"><i data-lucide="calendar-check" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Agenda clínica integrada</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Organização de horários, remarcações, presença e status de atendimento em um fluxo único para secretaria, profissionais e pacientes.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Prontuário eletrônico</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-emerald-100 bg-emerald-50 text-emerald-700"><i data-lucide="file-text" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Evolução</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Dor reduzida e conduta atualizada</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Prescrição</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Orientações disponíveis ao paciente</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Exames</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Resultado anexado ao atendimento</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-emerald-100 bg-emerald-50 text-emerald-700"><i data-lucide="file-text" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Prontuário eletrônico</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Histórico do paciente, evoluções, diagnósticos, prescrições, exames e encaminhamentos reunidos para apoiar decisões de cuidado.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Formulários e triagem</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-amber-100 bg-amber-50 text-amber-700"><i data-lucide="clipboard-check" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Pré-atendimento</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Questionário respondido</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Escala</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Dados estruturados para análise</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Pendência</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">3 formulários aguardando envio</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-amber-100 bg-amber-50 text-amber-700"><i data-lucide="clipboard-check" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Formulários e triagem</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Questionários de pré-atendimento e registros estruturados ajudam a qualificar a chegada do paciente e reduzem retrabalho.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Portal do paciente</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-cyan-100 bg-cyan-50 text-cyan-700"><i data-lucide="monitor-smartphone" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Cadastro</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Dados pessoais atualizados</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Solicitação</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Atendimento solicitado</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Documentos</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Prescrições e encaminhamentos</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-cyan-100 bg-cyan-50 text-cyan-700"><i data-lucide="monitor-smartphone" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Portal do paciente</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Autocadastro, solicitação de atendimento, dados cadastrais, formulários pendentes, prescrições e encaminhamentos no mesmo acesso.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Supervisão acadêmica</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-indigo-100 bg-indigo-50 text-indigo-700"><i data-lucide="book-open-check" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Aluno</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Atendimento em acompanhamento</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Supervisor</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Professor vinculado à equipe</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Agenda</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Rotina acadêmica monitorada</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-indigo-100 bg-indigo-50 text-indigo-700"><i data-lucide="book-open-check" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Supervisão acadêmica</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Acompanhamento de agendas e atendimentos dos alunos conforme perfil, mantendo o controle adequado para a clínica-escola.</p>
+</article>
+<article class="min-w-[88%] snap-start rounded-lg border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md sm:min-w-[560px] lg:min-w-[520px] xl:min-w-[600px]">
+  <div class="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
+  <div class="flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+    <div><p class="text-xs font-black uppercase tracking-[0.16em] text-slate-400">Exemplo do sistema</p><p class="mt-1 text-base font-black text-slate-950">Segurança e auditoria</p></div>
+    <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-rose-100 bg-rose-50 text-rose-700"><i data-lucide="shield-check" class="inline-block " style="width:20px;height:20px"></i></div>
+  </div>
+  <div class="space-y-3 p-4"><div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Contexto</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Acesso por perfil ativo</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">Auditoria</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Ações registradas</span>
+</div>
+<div class="grid grid-cols-[92px_1fr] gap-3 rounded-md border border-slate-100 bg-white p-3">
+  <span class="text-sm font-black text-blue-700">LGPD</span>
+  <span class="text-sm font-bold leading-6 text-slate-600">Dados sensíveis protegidos</span>
+</div></div>
+</div>
+  <div class="mt-5 flex items-center gap-3"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-rose-100 bg-rose-50 text-rose-700"><i data-lucide="shield-check" class="inline-block " style="width:22px;height:22px"></i></div><h3 class="text-xl font-black text-slate-950">Segurança e auditoria</h3></div>
+  <p class="mt-3 text-base font-medium leading-8 text-slate-600 sm:text-lg">Controle por contexto de atuação, bloqueios por perfil, notificações e rastreabilidade para uma rotina institucional mais confiável.</p>
+</article></div></div></section>
+<section id="pitch" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-[#2f6f73] text-white"><div class="mx-auto max-w-[1560px]"><div class="mx-auto max-w-4xl text-center">
+  <p class="text-sm font-black uppercase tracking-[0.18em] text-cyan-100">Pitch</p>
+  <h2 class="mt-3 text-3xl font-black tracking-normal sm:text-4xl">Apresentação do e-Clin</h2>
+  <div class="mt-8 overflow-hidden rounded-lg border-4 border-white bg-slate-950 shadow-xl">
+    <div class="flex min-h-[260px] flex-col items-center justify-center gap-4 px-6 py-12">
+      <div class="flex h-16 w-16 items-center justify-center rounded-full bg-white text-[#2f6f73]"><i data-lucide="play" class="inline-block " style="width:28px;height:28px"></i></div>
+      <p class="max-w-xl text-base font-semibold leading-7 text-white/85">Espaço reservado para o pitch.</p>
+    </div>
+  </div>
+</div></div></section>
+<section id="equipe" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-white"><div class="mx-auto max-w-[1560px]"><h2 class="text-center text-4xl font-black tracking-normal text-slate-950 sm:text-5xl">Equipe de Autoria e Desenvolvimento <span class="text-blue-700">&amp;lt;/&amp;gt;</span></h2>
+<div class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7"><article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Alexander Nunes Souza</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Filipe de Carvalho Godoy</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Ewerton Luis Souza Anjos</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Jose Fagner Silva Junqueira</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">João Gustavo Oliveira de Carvalho</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Katyane dos Santos</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Pedro William Andrade Carvalho</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Fullstack</p>
+</article></div></div></section>
+<section id="especialistas" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-slate-50"><div class="mx-auto max-w-[1560px]"><h2 class="text-center text-4xl font-black tracking-normal text-slate-950 sm:text-5xl">Especialistas de Domínio</h2>
+<div class="mx-auto mt-12 flex max-w-6xl flex-wrap justify-center gap-10"><article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Especialista a definir</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Especialista de Domínio</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Especialista a definir</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Especialista de Domínio</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Especialista a definir</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Especialista de Domínio</p>
+</article></div></div></section>
+<section id="mentores" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-white"><div class="mx-auto max-w-[1560px]"><h2 class="text-center text-4xl font-black tracking-normal text-slate-950 sm:text-5xl">Mentores</h2>
+<div class="mx-auto mt-12 flex max-w-6xl flex-wrap justify-center gap-10"><article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Prof.ª Débora Maria Coelho Nascimento</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Mentora</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Michel Dos Santos Soares</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Mentor</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Edilayne Meneses Salgueiro</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Mentora</p>
+</article>
+<article class="flex w-full max-w-[240px] flex-col items-center text-center">
+  <div class="flex h-28 w-28 items-center justify-center rounded-full bg-slate-200 text-slate-500 ring-4 ring-white"><i data-lucide="users-round" class="inline-block " style="width:38px;height:38px"></i></div>
+  <h3 class="mt-5 text-xl font-black text-slate-950">Ricardo Jose Paiva de Britto Salgueiro</h3>
+  <p class="mt-2 text-base font-bold text-blue-700">Mentor</p>
+</article></div></div></section>
+<section id="contato" class="w-full scroll-mt-28 px-6 py-20 sm:px-10 lg:px-14 bg-slate-50"><div class="mx-auto max-w-[1560px]"><div class="flex flex-col items-center text-center">
+  <h2 class="text-4xl font-black tracking-normal text-slate-950 sm:text-5xl">Ficou interessado?</h2>
+  <a href="mailto:e-clin@dcomp.ufs.br" class="mt-5 inline-flex items-center gap-2 text-xl font-bold text-blue-700 transition hover:text-blue-900 sm:text-2xl"><i data-lucide="mail" class="inline-block " style="width:22px;height:22px"></i> e-clin@dcomp.ufs.br</a>
+  <div class="mt-10 flex flex-col items-center gap-5">
+    <p class="max-w-2xl text-lg font-semibold leading-8 text-slate-600">Plataforma desenvolvida no contexto institucional da UFS e do Departamento de Computação.</p>
+  </div>
+  <div class="mt-8 grid w-full max-w-4xl gap-5 sm:grid-cols-3">
+    <div class="flex min-h-32 items-center justify-center rounded-lg border border-slate-200 bg-white px-6 py-6 text-2xl font-black text-slate-800 shadow-sm"><img src="assets/eclin-new.png" alt="e-Clin" width="180" height="120" class="max-h-24 w-auto max-w-full object-contain" /></div>
+    <div class="flex min-h-32 items-center justify-center rounded-lg border border-slate-200 bg-white px-6 py-6 text-2xl font-black text-slate-800 shadow-sm"><img src="assets/ufs-logo.png" alt="UFS" width="180" height="120" class="max-h-24 w-auto max-w-full object-contain" /></div>
+    <div class="flex min-h-32 items-center justify-center rounded-lg border border-slate-200 bg-white px-6 py-6 text-2xl font-black text-slate-800 shadow-sm"><img src="assets/dcomp-logo.png" alt="DComp" width="180" height="120" class="max-h-24 w-auto max-w-full object-contain" /></div>
+  </div>
+</div></div></section>
+<footer class="w-full bg-slate-950 px-5 py-5 text-white sm:px-8 lg:px-10">
+  <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-sm sm:flex-row">
+    <p class="text-center sm:text-left">Copyright © 2026 <strong>e-Clin</strong>. Todos os direitos reservados.</p>
+    <img src="assets/eclin_new.png" alt="e-Clin" width="34" height="34" class="h-8 w-8 object-contain" />
+  </div>
+</footer>
+  </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
