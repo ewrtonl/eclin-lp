@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="e-Clin">
+  <rect width="240" height="240" rx="52" fill="#eef7f7"/>
+  <circle cx="120" cy="96" r="48" fill="#2f6f73"/>
+  <path d="M76 152c18-22 70-22 88 0v22H76z" fill="#2f6f73" opacity=".9"/>
+  <path d="M120 62v68M86 96h68" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <text x="120" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#2f6f73">e-Clin</text>
+</svg>
