@@ -39,6 +39,29 @@ body {
   box-shadow: 0 16px 34px rgba(15, 23, 42, 0.18);
 }
 
+.team-photo-luis-eduardo {
+  object-position: 50% 18%;
+}
+
+.team-photo-tadeu {
+  object-position: 50% 22%;
+}
+
+.team-photo-joao-paulo {
+  object-position: 50% 18%;
+}
+
+.team-photo-gildevan {
+  object-position: 50% 20%;
+}
+
+.pitch-video {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #020617;
+}
+
 .feature-screenshot-frame {
   height: 250px;
   overflow: hidden;
